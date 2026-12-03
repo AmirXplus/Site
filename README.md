@@ -3,15 +3,17 @@
 
 # 🛍️ Sidka Shop | سیدکا شاپ
 
-**A modern digital shop for online services and products.**
+**A Digital Store for Online Products & Services**
 
-فروشگاه دیجیتال سیدکا؛ ارائه‌دهنده خدمات و محصولات آنلاین
+فروشگاه دیجیتال محصولات و خدمات آنلاین
 
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/AmirXplus/Site)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+
+[🇺🇸 English](#english) · [🇮🇷 فارسی](#فارسی)
 
 </div>
 
@@ -19,81 +21,233 @@
 
 ## 🇺🇸 English
 
-### 📌 About
+## 📌 About
 
-**Sidka Shop** is a digital storefront project designed to present online services and digital products through a clean and responsive interface.
+**Sidka Shop** is a digital storefront project built to present online services and digital products through a modern and accessible website.
 
-The project focuses on simplicity, usability, and a modern visual experience.
+The project focuses on a clean user interface, responsive layouts, and a straightforward browsing experience.
 
-### ✨ Features
+🌐 **Website:** https://sidkashop.qzz.io
 
-- 🛍️ Digital product and service showcase
+## ✨ Features
+
+- 🛍️ Digital products and services showcase
 - 🎨 Modern interface and visual design
-- 📱 Responsive layout for different screen sizes
-- 🌐 Static website structure
-- ⚡ Lightweight frontend implementation
-- 🔧 Easy-to-edit source files
+- 📱 Responsive layout for mobile and desktop
+- 🌐 Static frontend architecture
+- ⚡ Lightweight implementation
+- 🔧 Easy-to-edit source code
 
-### 🧰 Tech Stack
+## 🧰 Tech Stack
 
 - HTML5
 - CSS3
 - JavaScript
 - Git
 
-### 🚀 Getting Started
+## 📂 Project Structure
 
-#### 1. Clone the repository
+```text
+Site/
+├── index.html
+├── assets/
+├── README.md
+└── LICENSE
+```
+
+> This is an example structure. Actual files and directories may differ depending on the current repository version.
+
+## 🚀 Getting Started
+
+Follow the instructions below to download and run the project locally.
+
+### 1. Requirements
+
+You need:
+
+- A modern web browser
+- Git (optional, but recommended)
+- A code editor such as Visual Studio Code
+
+Python is optional and is only needed if you want to use its built-in local web server.
+
+### 2. Clone the Repository
+
+Open a terminal and run:
 
 ```bash
 git clone https://github.com/AmirXplus/Site.git
 ```
 
-#### 2. Open the project
+Enter the project directory:
 
 ```bash
 cd Site
 ```
 
-#### 3. Run locally
+### 3. Run the Website
 
-You can open `index.html` directly in your browser.
+**Option A — Open directly**
 
-Alternatively, use Python's built-in development server:
+Find `index.html` inside the project folder and open it with your browser.
+
+**Option B — Use a local development server**
+
+If Python is installed, run:
 
 ```bash
 python -m http.server 8000
 ```
 
-Then visit:
+Then open:
 
 ```text
 http://localhost:8000
 ```
 
-> Python is only an optional local preview tool. It is not a required project dependency.
+To stop the server, press `Ctrl + C` in the terminal.
 
-### 💻 Development
+## 💻 Platform-specific Instructions
 
-You can edit the project using any code editor, including:
+### 🪟 Windows
 
-- Visual Studio Code
-- Sublime Text
-- Notepad++
-- GitHub's web editor
+1. Install Git from [git-scm.com](https://git-scm.com/).
+2. Open PowerShell or Command Prompt.
+3. Clone the repository:
 
-### 🌍 Deployment
+```powershell
+git clone https://github.com/AmirXplus/Site.git
+cd Site
+```
 
-This static website can be deployed using:
+4. Open the project in Visual Studio Code:
 
-- [GitHub Pages](https://pages.github.com/)
-- [Netlify](https://www.netlify.com/)
-- [Cloudflare Pages](https://pages.cloudflare.com/)
-- [Vercel](https://vercel.com/)
+```powershell
+code .
+```
 
-Follow the hosting provider's documentation to connect your repository and publish the website.
+If the `code` command is unavailable, open Visual Studio Code manually and select **File → Open Folder**.
 
-### 🔄 Updating the Project
+To run a local server with Python:
+
+```powershell
+py -m http.server 8000
+```
+
+### 🐧 Linux
+
+Install Git using your distribution's package manager.
+
+For Debian and Ubuntu:
+
+```bash
+sudo apt update
+sudo apt install git
+```
+
+Clone and open the project:
+
+```bash
+git clone https://github.com/AmirXplus/Site.git
+cd Site
+```
+
+Start the local server:
+
+```bash
+python3 -m http.server 8000
+```
+
+### 🍎 macOS
+
+Install Git using the Xcode Command Line Tools:
+
+```bash
+xcode-select --install
+```
+
+Then clone the repository:
+
+```bash
+git clone https://github.com/AmirXplus/Site.git
+cd Site
+```
+
+Run the local server:
+
+```bash
+python3 -m http.server 8000
+```
+
+### 📱 Android / Termux
+
+Install Termux from a trusted source such as [F-Droid](https://f-droid.org/packages/com.termux/).
+
+Update packages:
+
+```bash
+pkg update && pkg upgrade
+```
+
+Install Git:
+
+```bash
+pkg install git
+```
+
+Clone the project:
+
+```bash
+git clone https://github.com/AmirXplus/Site.git
+cd Site
+```
+
+Optionally install Python for local preview:
+
+```bash
+pkg install python
+python -m http.server 8000
+```
+
+Open the following address in your Android browser:
+
+```text
+http://127.0.0.1:8000
+```
+
+## 🛠️ Editing the Project
+
+You can edit the source code using:
+
+- [Visual Studio Code](https://code.visualstudio.com/)
+- [Sublime Text](https://www.sublimetext.com/)
+- [Notepad++](https://notepad-plus-plus.org/)
+- GitHub's built-in editor
+
+For example, to edit the main page:
+
+1. Open the project folder.
+2. Find `index.html`.
+3. Open it with your preferred editor.
+4. Make your changes.
+5. Save the file.
+6. Refresh your browser to see the result.
+
+## 🐙 Editing Directly on GitHub
+
+You can make simple changes without downloading the repository.
+
+1. Open the [Sidka Shop repository](https://github.com/AmirXplus/Site).
+2. Select the file you want to edit.
+3. Click the pencil icon.
+4. Make your changes.
+5. Scroll down to the commit section.
+6. Enter a short description.
+7. Click **Commit changes**.
+
+For larger changes, using Git locally is recommended.
+
+## 🔄 Updating Your Local Copy
 
 To download the latest changes:
 
@@ -101,7 +255,11 @@ To download the latest changes:
 git pull origin main
 ```
 
-To upload your own changes:
+If your default branch is not named `main`, replace it with the correct branch name.
+
+## 📤 Uploading Your Changes
+
+After editing the project:
 
 ```bash
 git add .
@@ -109,16 +267,83 @@ git commit -m "Update website"
 git push origin main
 ```
 
-### 🤝 Contributing
+These commands:
 
-Contributions, suggestions, and improvements are welcome.
+- `git add .` stages your changes.
+- `git commit` saves them in your local Git history.
+- `git push` uploads them to GitHub.
+
+## 🌍 Deployment
+
+Sidka Shop can be deployed using static website hosting services.
+
+### GitHub Pages
+
+1. Open the repository on GitHub.
+2. Go to **Settings**.
+3. Select **Pages**.
+4. Under **Build and deployment**, choose **Deploy from a branch**.
+5. Select the `main` branch.
+6. Select the root directory.
+7. Save the settings.
+
+GitHub Pages will publish the website if the repository and account settings support it.
+
+Documentation: https://docs.github.com/pages
+
+### Netlify
+
+1. Sign in to [Netlify](https://www.netlify.com/).
+2. Choose **Add new project**.
+3. Select **Import an existing project**.
+4. Connect your GitHub account.
+5. Select the `Site` repository.
+6. Configure the publish directory according to the project structure.
+7. Deploy the website.
+
+For a simple static HTML project, a build command is usually not required.
+
+### Cloudflare Pages
+
+1. Open [Cloudflare Dashboard](https://dash.cloudflare.com/).
+2. Select **Workers & Pages**.
+3. Create a new Pages project.
+4. Connect the GitHub repository.
+5. Select the production branch.
+6. Configure the build settings.
+7. Deploy.
+
+### Vercel
+
+1. Sign in to [Vercel](https://vercel.com/).
+2. Select **Add New → Project**.
+3. Import the GitHub repository.
+4. Review the project settings.
+5. Deploy.
+
+## 🌐 Custom Domain
+
+To connect a custom domain:
+
+1. Add your domain in the hosting provider's domain settings.
+2. Open your domain registrar's DNS management panel.
+3. Add the DNS records required by your hosting provider.
+4. Wait for DNS propagation.
+5. Enable HTTPS after domain verification.
+
+**Important:** DNS records depend on the hosting provider. Do not remove existing MX records if you use email services on your domain.
+
+## 🤝 Contributing
+
+Suggestions, bug reports, and improvements are welcome.
 
 1. Fork the repository.
 2. Create a new branch.
 3. Make your changes.
-4. Submit a pull request.
+4. Commit your work.
+5. Open a Pull Request.
 
-### 📄 License
+## 📄 License
 
 This project is licensed under the **MIT License**.
 
@@ -128,87 +353,256 @@ See the [LICENSE](LICENSE) file for details.
 
 ## 🇮🇷 فارسی
 
-### 📌 درباره پروژه
+## 📌 درباره پروژه
 
-**سیدکا شاپ** یک پروژه فروشگاه دیجیتال است که با هدف معرفی و ارائه خدمات و محصولات آنلاین طراحی شده است.
+**Sidka Shop** یک فروشگاه دیجیتال برای معرفی و ارائه محصولات و خدمات آنلاین است.
 
-تمرکز این پروژه بر طراحی مدرن، سادگی استفاده و نمایش مناسب محتوا در دستگاه‌های مختلف است.
+هدف پروژه ایجاد یک تجربه کاربری ساده، طراحی مدرن و نمایش مناسب محتوا در دستگاه‌های مختلف است.
 
-### ✨ امکانات
+🌐 **آدرس وب‌سایت:** https://sidkashop.qzz.io
+
+## ✨ امکانات
 
 - 🛍️ نمایش محصولات و خدمات دیجیتال
-- 🎨 رابط کاربری مدرن و زیبا
+- 🎨 رابط کاربری مدرن
 - 📱 طراحی واکنش‌گرا برای موبایل و دسکتاپ
-- 🌐 ساختار وب‌سایت استاتیک
-- ⚡ پیاده‌سازی سبک در سمت کاربر
-- 🔧 امکان ویرایش آسان فایل‌های پروژه
+- 🌐 ساختار فرانت‌اند استاتیک
+- ⚡ پیاده‌سازی سبک
+- 🔧 امکان ویرایش آسان سورس‌کد
 
-### 🧰 فناوری‌های استفاده‌شده
+## 🧰 فناوری‌های استفاده‌شده
 
 - HTML5
 - CSS3
 - JavaScript
 - Git
 
-### 🚀 راه‌اندازی پروژه
+## 📂 ساختار پروژه
 
-#### ۱. دریافت مخزن
+```text
+Site/
+├── index.html
+├── assets/
+├── README.md
+└── LICENSE
+```
+
+> این ساختار صرفاً نمونه‌ای از چیدمان پروژه است و ممکن است با فایل‌های واقعی مخزن تفاوت داشته باشد.
+
+## 🚀 راه‌اندازی پروژه
+
+برای دریافت و اجرای پروژه روی سیستم خود، مراحل زیر را دنبال کنید.
+
+### ۱. پیش‌نیازها
+
+موارد موردنیاز:
+
+- یک مرورگر به‌روز
+- Git (اختیاری، اما پیشنهاد می‌شود)
+- یک ویرایشگر کد مانند Visual Studio Code
+
+نصب Python الزامی نیست؛ فقط در صورت تمایل به استفاده از سرور محلی داخلی پایتون به آن نیاز دارید.
+
+### ۲. دریافت مخزن
+
+ترمینال را باز کنید و دستور زیر را اجرا کنید:
 
 ```bash
 git clone https://github.com/AmirXplus/Site.git
 ```
 
-#### ۲. ورود به پوشه پروژه
+وارد پوشه پروژه شوید:
 
 ```bash
 cd Site
 ```
 
-#### ۳. اجرای محلی
+### ۳. اجرای وب‌سایت
 
-فایل `index.html` را مستقیماً با مرورگر باز کنید.
+**روش اول — اجرای مستقیم**
 
-همچنین می‌توانید از سرور داخلی پایتون استفاده کنید:
+فایل `index.html` را در پوشه پروژه پیدا کنید و با مرورگر باز کنید.
+
+**روش دوم — استفاده از سرور محلی**
+
+اگر Python نصب است، دستور زیر را اجرا کنید:
 
 ```bash
 python -m http.server 8000
 ```
 
-سپس وارد آدرس زیر شوید:
+سپس آدرس زیر را در مرورگر وارد کنید:
 
 ```text
 http://localhost:8000
 ```
 
-> پایتون فقط برای پیش‌نمایش محلی اختیاری است و وابستگی اصلی پروژه محسوب نمی‌شود.
+برای متوقف‌کردن سرور، در ترمینال کلیدهای `Ctrl + C` را فشار دهید.
 
-### 💻 ویرایش پروژه
+## 💻 آموزش مخصوص سیستم‌عامل‌ها
 
-برای ویرایش فایل‌ها می‌توانید از ابزارهایی مانند موارد زیر استفاده کنید:
+### 🪟 ویندوز
 
-- Visual Studio Code
-- Sublime Text
-- Notepad++
-- ویرایشگر آنلاین GitHub
+۱. Git را از [git-scm.com](https://git-scm.com/) نصب کنید.
 
-### 🌍 انتشار وب‌سایت
+۲. PowerShell یا Command Prompt را باز کنید.
 
-امکان انتشار پروژه روی سرویس‌های زیر وجود دارد:
+۳. مخزن را دریافت کنید:
 
-- [GitHub Pages](https://pages.github.com/)
-- [Netlify](https://www.netlify.com/)
-- [Cloudflare Pages](https://pages.cloudflare.com/)
-- [Vercel](https://vercel.com/)
+```powershell
+git clone https://github.com/AmirXplus/Site.git
+cd Site
+```
 
-برای اتصال مخزن و انتشار وب‌سایت، مستندات سرویس موردنظر را دنبال کنید.
+۴. برای بازکردن پروژه در Visual Studio Code:
 
-### 🔄 دریافت آخرین تغییرات
+```powershell
+code .
+```
+
+اگر دستور `code` شناخته نشد، برنامه VS Code را دستی باز کنید و از مسیر **File → Open Folder** پوشه پروژه را انتخاب کنید.
+
+برای اجرای سرور محلی با Python:
+
+```powershell
+py -m http.server 8000
+```
+
+### 🐧 لینوکس
+
+در توزیع‌های مبتنی بر Debian و Ubuntu، برای نصب Git:
+
+```bash
+sudo apt update
+sudo apt install git
+```
+
+سپس پروژه را دریافت کنید:
+
+```bash
+git clone https://github.com/AmirXplus/Site.git
+cd Site
+```
+
+اجرای سرور محلی:
+
+```bash
+python3 -m http.server 8000
+```
+
+### 🍎 مک
+
+برای نصب ابزارهای خط فرمان اپل:
+
+```bash
+xcode-select --install
+```
+
+سپس مخزن را دریافت کنید:
+
+```bash
+git clone https://github.com/AmirXplus/Site.git
+cd Site
+```
+
+اجرای سرور محلی:
+
+```bash
+python3 -m http.server 8000
+```
+
+### 📱 اندروید / ترموکس
+
+ترموکس را از یک منبع معتبر مانند [F-Droid](https://f-droid.org/packages/com.termux/) نصب کنید.
+
+ابتدا بسته‌ها را به‌روزرسانی کنید:
+
+```bash
+pkg update && pkg upgrade
+```
+
+نصب Git:
+
+```bash
+pkg install git
+```
+
+دریافت پروژه:
+
+```bash
+git clone https://github.com/AmirXplus/Site.git
+cd Site
+```
+
+در صورت نیاز به اجرای سرور محلی، Python را نصب کنید:
+
+```bash
+pkg install python
+python -m http.server 8000
+```
+
+حالا در مرورگر گوشی وارد آدرس زیر شوید:
+
+```text
+http://127.0.0.1:8000
+```
+
+## 🛠️ ویرایش پروژه
+
+برای ویرایش فایل‌های پروژه می‌توانید از ابزارهای زیر استفاده کنید:
+
+- [Visual Studio Code](https://code.visualstudio.com/)
+- [Sublime Text](https://www.sublimetext.com/)
+- [Notepad++](https://notepad-plus-plus.org/)
+- ویرایشگر داخلی GitHub
+
+برای مثال، جهت ویرایش صفحه اصلی:
+
+۱. پوشه پروژه را باز کنید.
+
+۲. فایل `index.html` را پیدا کنید.
+
+۳. فایل را با ویرایشگر دلخواه باز کنید.
+
+۴. تغییرات موردنظر را اعمال کنید.
+
+۵. فایل را ذخیره کنید.
+
+۶. مرورگر را Refresh کنید تا نتیجه را ببینید.
+
+## 🐙 ویرایش مستقیم در GitHub
+
+برای تغییرات ساده نیازی به دانلود پروژه ندارید.
+
+۱. وارد [مخزن Sidka Shop](https://github.com/AmirXplus/Site) شوید.
+
+۲. فایل موردنظر را انتخاب کنید.
+
+۳. روی آیکون مداد کلیک کنید.
+
+۴. تغییرات را اعمال کنید.
+
+۵. به قسمت Commit changes بروید.
+
+۶. یک توضیح کوتاه برای تغییرات بنویسید.
+
+۷. روی **Commit changes** کلیک کنید.
+
+برای تغییرات بزرگ‌تر، استفاده از Git روی سیستم شخصی پیشنهاد می‌شود.
+
+## 🔄 دریافت آخرین تغییرات
+
+برای دریافت نسخه جدید پروژه:
 
 ```bash
 git pull origin main
 ```
 
-برای ارسال تغییرات خودتان:
+اگر Branch اصلی مخزن نام دیگری دارد، به‌جای `main` نام همان Branch را وارد کنید.
+
+## 📤 ارسال تغییرات به GitHub
+
+پس از ویرایش فایل‌ها:
 
 ```bash
 git add .
@@ -216,9 +610,101 @@ git commit -m "Update website"
 git push origin main
 ```
 
-### 🤝 مشارکت
+کاربرد دستورات:
 
-از پیشنهادها، گزارش مشکلات و مشارکت در بهبود پروژه استقبال می‌شود.
+- `git add .` تغییرات را برای ثبت آماده می‌کند.
+- `git commit` تغییرات را در تاریخچه محلی ذخیره می‌کند.
+- `git push` تغییرات را به GitHub ارسال می‌کند.
+
+## 🌍 انتشار وب‌سایت
+
+برای انتشار نسخه استاتیک Sidka Shop می‌توانید از سرویس‌های زیر استفاده کنید.
+
+### GitHub Pages
+
+۱. وارد مخزن در GitHub شوید.
+
+۲. به بخش **Settings** بروید.
+
+۳. گزینه **Pages** را انتخاب کنید.
+
+۴. در قسمت **Build and deployment**، گزینه **Deploy from a branch** را انتخاب کنید.
+
+۵. Branch را روی `main` قرار دهید.
+
+۶. پوشه Root را انتخاب کنید.
+
+۷. تنظیمات را ذخیره کنید.
+
+اگر تنظیمات مخزن و حساب کاربری مناسب باشد، GitHub Pages وب‌سایت را منتشر می‌کند.
+
+مستندات: https://docs.github.com/pages
+
+### Netlify
+
+۱. وارد [Netlify](https://www.netlify.com/) شوید.
+
+۲. گزینه **Add new project** را انتخاب کنید.
+
+۳. روی **Import an existing project** کلیک کنید.
+
+۴. حساب GitHub خود را متصل کنید.
+
+۵. مخزن `Site` را انتخاب کنید.
+
+۶. پوشه انتشار را مطابق ساختار پروژه تنظیم کنید.
+
+۷. روی Deploy کلیک کنید.
+
+برای یک پروژه HTML استاتیک ساده معمولاً نیازی به Build Command نیست.
+
+### Cloudflare Pages
+
+۱. وارد [Cloudflare Dashboard](https://dash.cloudflare.com/) شوید.
+
+۲. بخش **Workers & Pages** را باز کنید.
+
+۳. یک پروژه Pages جدید بسازید.
+
+۴. مخزن GitHub را متصل کنید.
+
+۵. Branch اصلی را انتخاب کنید.
+
+۶. تنظیمات Build را بررسی کنید.
+
+۷. پروژه را منتشر کنید.
+
+### Vercel
+
+۱. وارد [Vercel](https://vercel.com/) شوید.
+
+۲. گزینه **Add New → Project** را انتخاب کنید.
+
+۳. مخزن GitHub را Import کنید.
+
+۴. تنظیمات پروژه را بررسی کنید.
+
+۵. روی Deploy کلیک کنید.
+
+## 🌐 اتصال دامنه اختصاصی
+
+برای اتصال دامنه شخصی:
+
+۱. دامنه را در تنظیمات سرویس میزبانی اضافه کنید.
+
+۲. وارد پنل مدیریت DNS دامنه شوید.
+
+۳. رکوردهای موردنیاز سرویس میزبانی را وارد کنید.
+
+۴. منتظر انتشار تغییرات DNS بمانید.
+
+۵. پس از تأیید دامنه، HTTPS را فعال کنید.
+
+**نکته مهم:** رکوردهای DNS به سرویس میزبانی بستگی دارند. اگر از ایمیل اختصاصی دامنه استفاده می‌کنید، رکوردهای MX موجود را بدون بررسی حذف نکنید.
+
+## 🤝 مشارکت
+
+از پیشنهادها، گزارش مشکلات و بهبودهای پروژه استقبال می‌شود.
 
 ۱. مخزن را Fork کنید.
 
@@ -226,11 +712,12 @@ git push origin main
 
 ۳. تغییرات خود را اعمال کنید.
 
-۴. یک Pull Request ارسال کنید.
+۴. تغییرات را Commit کنید.
 
-### 📄 مجوز
+۵. یک Pull Request ارسال کنید.
+
+## 📄 مجوز
 
 این پروژه تحت مجوز **MIT** منتشر شده است.
 
 برای اطلاعات بیشتر فایل [LICENSE](LICENSE) را مطالعه کنید.
-
