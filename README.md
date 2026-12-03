@@ -1,113 +1,121 @@
+<div align="center">
 
 # Sidka Shop
 
-[English](#english) | [فارسی](#persian)
+A Persian digital storefront for presenting digital services and products.
+
+[English](#english) · [فارسی](#فارسی)
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+
+</div>
 
 ---
-
-<a id="english"></a>
 
 ## English
 
 ### Overview
 
-This repository contains the source code for the Sidka Shop website.
+Sidka Shop is a Persian digital storefront project designed to present digital products and services through a modern web interface.
 
-The website provides information about digital products and services, including product details, pricing, service pages, and contact information.
+The project focuses on providing visitors with an accessible way to explore available services, review information, and interact with the storefront.
 
-### Website
+### Features
 
-https://sidkashop.us.ci
+- Persian-language user interface
+- Responsive web design
+- Product and service presentation
+- Pricing and subscription information
+- Interactive frontend elements
+- Customizable website structure
+- Support for static website hosting
 
-### Repository Structure
+### Technologies
 
-```text
-Site/
-├── Logo.png
-├── index.html
-├── features.html
-├── pay.html
-├── ticket.html
-├── style.css
-├── pages.css
-├── script.js
-├── core.js
-├── robots.txt
-└── sitemap.xml
-```
+| Technology | Purpose |
+| --- | --- |
+| HTML5 | Page structure |
+| CSS3 | Styling and responsive layouts |
+| JavaScript | Frontend interactions |
 
 ### Getting Started
 
-Clone the repository:
+#### 1. Clone the repository
 
 ```bash
 git clone https://github.com/AmirXplus/Site.git
+```
+
+#### 2. Open the project
+
+```bash
 cd Site
 ```
 
-No package installation or build process is required for the static website files.
+#### 3. Run locally
 
-### Local Preview
+You can open the project's HTML entry point directly in a browser.
 
-Open `index.html` in a web browser.
+Alternatively, use Python's built-in HTTP server:
 
-The additional HTML pages can also be opened directly.
+```bash
+python -m http.server 8000
+```
 
-If you use Visual Studio Code, you can preview the website with the Live Server extension.
+Then visit:
 
-### Editing
+```text
+http://localhost:8000
+```
 
-You can edit the files using a local code editor or GitHub's web interface.
+Python is only used here as an optional local development server. It is not necessarily a project dependency.
 
-To edit through GitHub:
+### Development
 
-1. Open the repository.
-2. Select the file you want to modify.
-3. Open the file editor.
-4. Apply your changes.
-5. Commit the changes.
+You can edit the source files using any code editor.
+
+Common choices include:
+
+- Visual Studio Code
+- WebStorm
+- Sublime Text
+- Any editor that supports HTML, CSS, and JavaScript
+
+After making changes, refresh the browser to see the updated result.
 
 ### Deployment
 
-The repository contains static website files and can be deployed using a static hosting provider.
+Sidka Shop can be deployed using static website hosting services.
 
-Supported deployment options include:
+Supported hosting options include:
 
 - GitHub Pages
 - Netlify
 - Cloudflare Pages
-- Other static hosting services
+- Vercel
 
-#### GitHub Pages
+The exact deployment configuration depends on the hosting provider and the project's current file structure.
 
-1. Open the repository settings.
-2. Navigate to Pages.
-3. Select Deploy from a branch.
-4. Choose the `main` branch.
-5. Select the root directory.
-6. Save the configuration.
-
-GitHub Pages will publish the website after deployment completes.
-
-#### Custom Domain Configuration
+### Custom Domain
 
 To connect a custom domain:
 
-1. Open your domain provider's DNS management panel.
-2. Add the DNS records required by your hosting provider.
-3. Configure the custom domain in the hosting settings.
-4. Wait for DNS propagation and domain verification.
-5. Enable HTTPS when available.
+1. Add your domain in your hosting provider's domain settings.
+2. Open your domain registrar's DNS management panel.
+3. Add the DNS records provided by your hosting provider.
+4. Wait for DNS propagation.
+5. Enable HTTPS after domain verification.
 
-For GitHub Pages, configure the root domain and any required subdomains using the DNS records specified in the official documentation.
+If you use DNSHE, manage the required records through its DNS panel.
 
-Documentation:
-
-https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site
+For a GitHub Pages deployment, use the DNS records currently recommended by GitHub for your domain type. Do not copy records from an unrelated hosting provider.
 
 ### Updating the Repository
 
-After making local changes:
+After modifying the project, you can publish your changes with Git:
 
 ```bash
 git add .
@@ -115,126 +123,108 @@ git commit -m "Update website"
 git push origin main
 ```
 
-If the repository is connected to a deployment provider, new commits may trigger an automatic deployment.
+### Contributing
+
+Contributions and suggestions are welcome.
+
+If you find an issue or have an improvement in mind, you can open an issue or submit a pull request.
 
 ### License
 
-No license file is currently listed in this repository. Do not assume that the source code is available for unrestricted reuse.
+This project is licensed under the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
 
 ---
-
-<a id="persian"></a>
 
 ## فارسی
 
 ### معرفی
 
-این مخزن شامل کدهای منبع وب‌سایت سیدکا شاپ است.
+سیدکا شاپ یک فروشگاه اینترنتی فارسی برای معرفی و نمایش محصولات و خدمات دیجیتال است.
 
-وب‌سایت اطلاعات محصولات و خدمات دیجیتال را به همراه جزئیات، قیمت‌ها، صفحات خدمات و راه‌های ارتباطی نمایش می‌دهد.
+این پروژه با هدف ایجاد یک رابط کاربری مدرن و ساده طراحی شده تا کاربران بتوانند خدمات موجود را مشاهده کنند و اطلاعات مربوط به آن‌ها را بررسی کنند.
 
-### آدرس وب‌سایت
+### امکانات
 
-https://sidkashop.us.ci
+- رابط کاربری فارسی
+- طراحی واکنش‌گرا
+- نمایش محصولات و خدمات
+- نمایش قیمت‌ها و پلن‌های اشتراک
+- المان‌های تعاملی در رابط کاربری
+- ساختار قابل توسعه و شخصی‌سازی
+- قابلیت میزبانی به‌صورت وب‌سایت استاتیک
 
-### ساختار مخزن
+### فناوری‌ها
 
-```text
-Site/
-├── Logo.png
-├── index.html
-├── features.html
-├── pay.html
-├── ticket.html
-├── style.css
-├── pages.css
-├── script.js
-├── core.js
-├── robots.txt
-└── sitemap.xml
-```
+| فناوری | کاربرد |
+| --- | --- |
+| HTML5 | ساختار صفحات |
+| CSS3 | طراحی و استایل‌دهی |
+| JavaScript | تعاملات سمت کاربر |
 
-### دریافت پروژه
+### راه‌اندازی پروژه
+
+ابتدا مخزن را دریافت کنید:
 
 ```bash
 git clone https://github.com/AmirXplus/Site.git
+```
+
+وارد پوشه پروژه شوید:
+
+```bash
 cd Site
 ```
 
-برای اجرای فایل‌های استاتیک پروژه، نیازی به نصب پکیج یا اجرای فرایند Build نیست.
+برای مشاهده پروژه می‌توانید فایل HTML اصلی را مستقیماً در مرورگر باز کنید.
 
-### مشاهده محلی
+همچنین می‌توانید از سرور داخلی پایتون استفاده کنید:
 
-فایل `index.html` را با مرورگر باز کنید.
+```bash
+python -m http.server 8000
+```
 
-صفحات HTML دیگر پروژه نیز به همین روش قابل مشاهده هستند.
+سپس آدرس زیر را در مرورگر باز کنید:
 
-در صورت استفاده از Visual Studio Code، می‌توانید از افزونه Live Server برای مشاهده محلی سایت استفاده کنید.
+```text
+http://localhost:8000
+```
 
-### ویرایش
+استفاده از پایتون در این بخش اختیاری است و صرفاً برای اجرای محلی پروژه پیشنهاد شده است.
 
-امکان ویرایش فایل‌ها از طریق ویرایشگرهای کد یا محیط وب GitHub وجود دارد.
+### ویرایش و توسعه
 
-برای ویرایش از طریق GitHub:
+برای ویرایش پروژه می‌توانید از ویرایشگرهای مختلفی مانند Visual Studio Code استفاده کنید.
 
-۱. وارد مخزن شوید.
-
-۲. فایل موردنظر را انتخاب کنید.
-
-۳. ویرایشگر فایل را باز کنید.
-
-۴. تغییرات را اعمال کنید.
-
-۵. تغییرات را Commit کنید.
+پس از اعمال تغییرات، صفحه را در مرورگر به‌روزرسانی کنید تا نتیجه را مشاهده کنید.
 
 ### انتشار و میزبانی
 
-فایل‌های این مخزن از نوع استاتیک هستند و امکان انتشار آن‌ها روی سرویس‌های میزبانی سایت استاتیک وجود دارد.
-
-از جمله:
+این پروژه قابلیت انتشار روی سرویس‌های میزبانی وب‌سایت استاتیک را دارد:
 
 - GitHub Pages
 - Netlify
 - Cloudflare Pages
-- سایر سرویس‌های میزبانی استاتیک
+- Vercel
 
-#### راه‌اندازی GitHub Pages
+تنظیمات دقیق انتشار به ساختار فعلی پروژه و سرویس میزبانی انتخاب‌شده بستگی دارد.
 
-۱. وارد تنظیمات مخزن شوید.
-
-۲. بخش Pages را باز کنید.
-
-۳. گزینه Deploy from a branch را انتخاب کنید.
-
-۴. شاخه `main` را انتخاب کنید.
-
-۵. پوشه اصلی مخزن را انتخاب کنید.
-
-۶. تنظیمات را ذخیره کنید.
-
-پس از تکمیل انتشار، سایت از طریق آدرس ارائه‌شده توسط GitHub قابل دسترسی خواهد بود.
-
-#### اتصال دامنه اختصاصی
+### اتصال دامنه اختصاصی
 
 برای اتصال دامنه:
 
-۱. وارد پنل مدیریت DNS شرکت ارائه‌دهنده دامنه شوید.
+1. دامنه را در پنل سرویس میزبانی اضافه کنید.
+2. وارد پنل مدیریت DNS دامنه شوید.
+3. رکوردهای موردنیاز سرویس میزبانی را ثبت کنید.
+4. منتظر انتشار تغییرات DNS بمانید.
+5. پس از تأیید دامنه، HTTPS را فعال کنید.
 
-۲. رکوردهای موردنیاز سرویس میزبانی را اضافه کنید.
+در صورت استفاده از DNSHE، رکوردها را از طریق پنل مدیریت DNS آن تنظیم کنید.
 
-۳. دامنه را در تنظیمات سرویس میزبانی ثبت کنید.
+### ثبت تغییرات در GitHub
 
-۴. منتظر انتشار تغییرات DNS و تأیید دامنه بمانید.
-
-۵. پس از تأیید، HTTPS را فعال کنید.
-
-برای GitHub Pages، رکوردهای دامنه اصلی و زیردامنه‌ها را مطابق مستندات رسمی تنظیم کنید.
-
-مستندات:
-
-https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site
-
-### ارسال تغییرات
+پس از ویرایش پروژه، دستورات زیر را اجرا کنید:
 
 ```bash
 git add .
@@ -242,8 +232,14 @@ git commit -m "Update website"
 git push origin main
 ```
 
-در صورت اتصال مخزن به سرویس میزبانی، ممکن است تغییرات جدید به‌صورت خودکار منتشر شوند.
+### مشارکت
 
-### مجوز
+پیشنهادها و مشارکت در توسعه پروژه مورد استقبال قرار می‌گیرند.
 
-در حال حاضر فایل License در مخزن فهرست نشده است. بنابراین نباید استفاده مجدد از کدهای پروژه را بدون اجازه مجاز فرض کرد.
+برای گزارش مشکلات یا ارائه قابلیت‌های جدید می‌توانید Issue ایجاد کنید یا Pull Request ارسال کنید.
+
+### مجوز استفاده
+
+این پروژه تحت مجوز MIT منتشر شده است.
+
+برای مشاهده جزئیات، فایل [LICENSE](LICENSE) را مطالعه کنید.
