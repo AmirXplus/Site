@@ -1,50 +1,42 @@
 
-<div align="center">
+# Sidka Shop
 
-# Sidka Shop | سیدکا شاپ
-
-**A Persian Digital Storefront**
-
-[🇺🇸 English](#english) · [🇮🇷 فارسی](#persian)
-
-</div>
+[English](#english) | [فارسی](#persian)
 
 ---
 
 <a id="english"></a>
 
-## 🇺🇸 English
+## English
 
-[فارسی](#persian)
+### Overview
 
-### About
+This repository contains the source code for the Sidka Shop website.
 
-Sidka Shop is a Persian digital storefront designed to showcase digital products and online services through a modern and responsive interface.
+The website provides information about digital products and services, including product details, pricing, service pages, and contact information.
 
-The project focuses on a clean user experience, organized product sections, service descriptions, pricing information, and accessible navigation.
+### Website
 
-### Features
+https://sidkashop.us.ci
 
-- Modern storefront interface
-- Responsive design for mobile and desktop
-- Product and service listings
-- Pricing and subscription sections
-- About and contact sections
-- Persian-language interface
-- Custom visual design
-- Static frontend architecture
+### Repository Structure
 
-### Technologies
+```text
+Site/
+├── Logo.png
+├── index.html
+├── features.html
+├── pay.html
+├── ticket.html
+├── style.css
+├── pages.css
+├── script.js
+├── core.js
+├── robots.txt
+└── sitemap.xml
+```
 
-- HTML5
-- CSS3
-- JavaScript
-
-### Repository
-
-https://github.com/AmirXplus/Site
-
-### Installation
+### Getting Started
 
 Clone the repository:
 
@@ -53,104 +45,69 @@ git clone https://github.com/AmirXplus/Site.git
 cd Site
 ```
 
-### Running Locally
+No package installation or build process is required for the static website files.
 
-You can open `index.html` directly in your browser.
+### Local Preview
 
-Alternatively, run a local server.
+Open `index.html` in a web browser.
 
-**Windows PowerShell / CMD**
+The additional HTML pages can also be opened directly.
 
-```powershell
-py -m http.server 8000
-```
-
-**Linux / macOS**
-
-```bash
-python3 -m http.server 8000
-```
-
-**Android Termux**
-
-```bash
-pkg update
-pkg install git python
-git clone https://github.com/AmirXplus/Site.git
-cd Site
-python -m http.server 8000
-```
-
-Open:
-
-```text
-http://localhost:8000
-```
+If you use Visual Studio Code, you can preview the website with the Live Server extension.
 
 ### Editing
 
-You can edit the source files using:
+You can edit the files using a local code editor or GitHub's web interface.
 
-- Visual Studio Code
-- Notepad++
-- Sublime Text
-- Android code editors
-- GitHub Web Editor
-
-To edit directly on GitHub:
+To edit through GitHub:
 
 1. Open the repository.
-2. Select a file.
-3. Click the edit icon.
-4. Make your changes.
+2. Select the file you want to modify.
+3. Open the file editor.
+4. Apply your changes.
 5. Commit the changes.
 
-### Deployment and Hosting
+### Deployment
 
-This is a static frontend project. It can be deployed using:
+The repository contains static website files and can be deployed using a static hosting provider.
+
+Supported deployment options include:
 
 - GitHub Pages
 - Netlify
 - Cloudflare Pages
-- Vercel
-- Other static hosting providers
+- Other static hosting services
 
-#### GitHub Pages Setup
+#### GitHub Pages
 
-1. Open the repository on GitHub.
-2. Navigate to **Settings**.
-3. Open **Pages**.
-4. Select **Deploy from a branch**.
-5. Choose the `main` branch.
-6. Select `/ (root)`.
-7. Save your settings.
+1. Open the repository settings.
+2. Navigate to Pages.
+3. Select Deploy from a branch.
+4. Choose the `main` branch.
+5. Select the root directory.
+6. Save the configuration.
 
-GitHub Pages will publish your website and provide a public URL.
+GitHub Pages will publish the website after deployment completes.
 
-#### Custom Domain and DNS
+#### Custom Domain Configuration
 
-If you own a domain purchased from a provider such as DNSHE, you can connect it to your hosting provider.
-
-General steps:
+To connect a custom domain:
 
 1. Open your domain provider's DNS management panel.
 2. Add the DNS records required by your hosting provider.
-3. Configure your custom domain in the hosting settings.
-4. Wait for DNS propagation.
-5. Enable HTTPS after domain verification.
+3. Configure the custom domain in the hosting settings.
+4. Wait for DNS propagation and domain verification.
+5. Enable HTTPS when available.
 
-For GitHub Pages, the usual configuration includes:
+For GitHub Pages, configure the root domain and any required subdomains using the DNS records specified in the official documentation.
 
-- A records for the root domain.
-- A CNAME record for a subdomain such as `www`, pointing to your GitHub Pages hostname.
-
-Always use the latest DNS values from GitHub's official documentation:
+Documentation:
 
 https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site
 
-#### Updating the Website
+### Updating the Repository
 
-After making changes locally:
+After making local changes:
 
 ```bash
 git add .
@@ -158,109 +115,73 @@ git commit -m "Update website"
 git push origin main
 ```
 
-If your hosting provider is connected to GitHub, updates may be deployed automatically.
-
-### Project Status
-
-This repository contains the source code of Sidka Shop. Its design and features may evolve over time.
+If the repository is connected to a deployment provider, new commits may trigger an automatic deployment.
 
 ### License
 
-Unless a license file is included in this repository, all rights are reserved by the repository owner.
+No license file is currently listed in this repository. Do not assume that the source code is available for unrestricted reuse.
 
 ---
 
 <a id="persian"></a>
 
-## 🇮🇷 فارسی
+## فارسی
 
-[English](#english)
+### معرفی
 
-### درباره پروژه
+این مخزن شامل کدهای منبع وب‌سایت سیدکا شاپ است.
 
-سیدکا شاپ یک فروشگاه اینترنتی فارسی با هدف معرفی و ارائه محصولات دیجیتال و خدمات آنلاین است.
+وب‌سایت اطلاعات محصولات و خدمات دیجیتال را به همراه جزئیات، قیمت‌ها، صفحات خدمات و راه‌های ارتباطی نمایش می‌دهد.
 
-این پروژه با تمرکز بر طراحی مدرن، تجربه کاربری مناسب، نمایش منظم محصولات و دسترسی آسان به بخش‌های مختلف سایت توسعه داده شده است.
+### آدرس وب‌سایت
 
-### امکانات
+https://sidkashop.us.ci
 
-- رابط کاربری مدرن
-- طراحی واکنش‌گرا برای موبایل و دسکتاپ
-- بخش معرفی محصولات و خدمات
-- نمایش قیمت‌ها و پلن‌های اشتراک
-- بخش درباره ما و تماس با ما
-- رابط کاربری فارسی
-- طراحی بصری اختصاصی
-- ساختار فرانت‌اند استاتیک
-
-### فناوری‌ها
-
-- HTML5
-- CSS3
-- JavaScript
-
-### مخزن پروژه
-
-https://github.com/AmirXplus/Site
-
-### نصب و دریافت پروژه
-
-```bash
-git clone https://github.com/AmirXplus/Site.git
-cd Site
-```
-
-### اجرای محلی
-
-می‌توانید فایل `index.html` را مستقیماً با مرورگر باز کنید.
-
-همچنین می‌توانید از سرور محلی استفاده کنید.
-
-**ویندوز PowerShell / CMD**
-
-```powershell
-py -m http.server 8000
-```
-
-**لینوکس و macOS**
-
-```bash
-python3 -m http.server 8000
-```
-
-**اندروید Termux**
-
-```bash
-pkg update
-pkg install git python
-git clone https://github.com/AmirXplus/Site.git
-cd Site
-python -m http.server 8000
-```
-
-سپس آدرس زیر را باز کنید:
+### ساختار مخزن
 
 ```text
-http://localhost:8000
+Site/
+├── Logo.png
+├── index.html
+├── features.html
+├── pay.html
+├── ticket.html
+├── style.css
+├── pages.css
+├── script.js
+├── core.js
+├── robots.txt
+└── sitemap.xml
 ```
 
-### ویرایش پروژه
+### دریافت پروژه
 
-برای ویرایش فایل‌های پروژه می‌توانید از ابزارهای زیر استفاده کنید:
+```bash
+git clone https://github.com/AmirXplus/Site.git
+cd Site
+```
 
-- Visual Studio Code
-- Notepad++
-- Sublime Text
-- ویرایشگرهای کدنویسی اندروید
-- ویرایشگر آنلاین GitHub
+برای اجرای فایل‌های استاتیک پروژه، نیازی به نصب پکیج یا اجرای فرایند Build نیست.
 
-برای ویرایش مستقیم در GitHub:
+### مشاهده محلی
+
+فایل `index.html` را با مرورگر باز کنید.
+
+صفحات HTML دیگر پروژه نیز به همین روش قابل مشاهده هستند.
+
+در صورت استفاده از Visual Studio Code، می‌توانید از افزونه Live Server برای مشاهده محلی سایت استفاده کنید.
+
+### ویرایش
+
+امکان ویرایش فایل‌ها از طریق ویرایشگرهای کد یا محیط وب GitHub وجود دارد.
+
+برای ویرایش از طریق GitHub:
 
 ۱. وارد مخزن شوید.
 
 ۲. فایل موردنظر را انتخاب کنید.
 
-۳. روی آیکون ویرایش کلیک کنید.
+۳. ویرایشگر فایل را باز کنید.
 
 ۴. تغییرات را اعمال کنید.
 
@@ -268,62 +189,52 @@ http://localhost:8000
 
 ### انتشار و میزبانی
 
-این پروژه از نوع فرانت‌اند استاتیک است و می‌توان آن را روی سرویس‌های مختلف میزبانی منتشر کرد:
+فایل‌های این مخزن از نوع استاتیک هستند و امکان انتشار آن‌ها روی سرویس‌های میزبانی سایت استاتیک وجود دارد.
+
+از جمله:
 
 - GitHub Pages
 - Netlify
 - Cloudflare Pages
-- Vercel
 - سایر سرویس‌های میزبانی استاتیک
 
 #### راه‌اندازی GitHub Pages
 
-۱. وارد مخزن پروژه شوید.
+۱. وارد تنظیمات مخزن شوید.
 
-۲. به بخش **Settings** بروید.
+۲. بخش Pages را باز کنید.
 
-۳. گزینه **Pages** را باز کنید.
+۳. گزینه Deploy from a branch را انتخاب کنید.
 
-۴. گزینه **Deploy from a branch** را انتخاب کنید.
+۴. شاخه `main` را انتخاب کنید.
 
-۵. شاخه `main` را انتخاب کنید.
+۵. پوشه اصلی مخزن را انتخاب کنید.
 
-۶. پوشه `/ (root)` را انتخاب کنید.
+۶. تنظیمات را ذخیره کنید.
 
-۷. تنظیمات را ذخیره کنید.
+پس از تکمیل انتشار، سایت از طریق آدرس ارائه‌شده توسط GitHub قابل دسترسی خواهد بود.
 
-پس از انتشار، GitHub یک آدرس عمومی برای سایت ایجاد می‌کند.
+#### اتصال دامنه اختصاصی
 
-#### اتصال دامنه اختصاصی و DNS
+برای اتصال دامنه:
 
-اگر دامنه‌ای از شرکت‌هایی مانند DNSHE خریداری کرده‌اید، می‌توانید آن را به سرویس میزبانی متصل کنید.
+۱. وارد پنل مدیریت DNS شرکت ارائه‌دهنده دامنه شوید.
 
-مراحل کلی:
+۲. رکوردهای موردنیاز سرویس میزبانی را اضافه کنید.
 
-۱. وارد پنل مدیریت دامنه شوید.
+۳. دامنه را در تنظیمات سرویس میزبانی ثبت کنید.
 
-۲. بخش مدیریت DNS را باز کنید.
+۴. منتظر انتشار تغییرات DNS و تأیید دامنه بمانید.
 
-۳. رکوردهای موردنیاز سرویس میزبانی را وارد کنید.
+۵. پس از تأیید، HTTPS را فعال کنید.
 
-۴. دامنه را در تنظیمات سرویس میزبانی ثبت کنید.
+برای GitHub Pages، رکوردهای دامنه اصلی و زیردامنه‌ها را مطابق مستندات رسمی تنظیم کنید.
 
-۵. منتظر انتشار تغییرات DNS بمانید.
-
-۶. پس از تأیید دامنه، HTTPS را فعال کنید.
-
-در GitHub Pages معمولاً:
-
-- برای دامنه اصلی از رکوردهای A استفاده می‌شود.
-- برای زیردامنه‌ای مانند `www` از رکورد CNAME استفاده می‌شود که به آدرس GitHub Pages اشاره می‌کند.
-
-مقادیر دقیق و به‌روز را از مستندات رسمی GitHub دریافت کنید:
+مستندات:
 
 https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site
 
-#### به‌روزرسانی سایت
-
-پس از اعمال تغییرات:
+### ارسال تغییرات
 
 ```bash
 git add .
@@ -331,12 +242,8 @@ git commit -m "Update website"
 git push origin main
 ```
 
-در صورت اتصال مخزن به سرویس میزبانی، تغییرات می‌توانند به‌صورت خودکار منتشر شوند.
-
-### وضعیت پروژه
-
-این مخزن شامل کدهای منبع وب‌سایت Sidka Shop است و امکانات و طراحی آن ممکن است در آینده تغییر کند.
+در صورت اتصال مخزن به سرویس میزبانی، ممکن است تغییرات جدید به‌صورت خودکار منتشر شوند.
 
 ### مجوز
 
-در صورت نبود فایل License در مخزن، حقوق پروژه متعلق به مالک مخزن است.
+در حال حاضر فایل License در مخزن فهرست نشده است. بنابراین نباید استفاده مجدد از کدهای پروژه را بدون اجازه مجاز فرض کرد.
