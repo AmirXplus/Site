@@ -1,19 +1,11 @@
 
 <div align="center">
 
-# 🛍️ Sidka Shop
+# Sidka Shop | سیدکا شاپ
 
-### Digital Storefront & Web Development Project
+**A Persian Digital Storefront**
 
-[![Website](https://img.shields.io/badge/Website-Sidka%20Shop-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sidkashop.qzz.io)
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/AmirXplus/Site)
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-
-🇺🇸 English · 🇮🇷 فارسی
+[🇺🇸 English](#english) · [🇮🇷 فارسی](#persian)
 
 </div>
 
@@ -23,42 +15,36 @@
 
 ## 🇺🇸 English
 
-### 📌 About
+[فارسی](#persian)
 
-**Sidka Shop** is a Persian digital storefront developed to present digital services, subscription plans, and customer support features through a modern web interface.
+### About
 
-The project focuses on usability, responsive design, and straightforward customer interactions.
+Sidka Shop is a Persian digital storefront designed to showcase digital products and online services through a modern and responsive interface.
 
-### ✨ Features
+The project focuses on a clean user experience, organized product sections, service descriptions, pricing information, and accessible navigation.
 
-- 🛒 Digital service and product listings
-- 💳 Payment and order-related interface
-- 📦 Subscription plans and pricing
-- 🎨 Custom dark-themed visual design
-- 📱 Responsive layouts
-- 🎟️ Customer support and ticket interface
-- 🔎 SEO metadata and social sharing metadata
-- ⚡ JavaScript-powered interactions
+### Features
 
-### 🛠️ Built With
+- Modern storefront interface
+- Responsive design for mobile and desktop
+- Product and service listings
+- Pricing and subscription sections
+- About and contact sections
+- Persian-language interface
+- Custom visual design
+- Static frontend architecture
 
-<div align="center">
+### Technologies
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,cloudflare,git,github)](https://skillicons.dev)
+- HTML5
+- CSS3
+- JavaScript
 
-</div>
+### Repository
 
-### 📂 Main Files
+https://github.com/AmirXplus/Site
 
-| File | Description |
-|---|---|
-| `index.html` | Main storefront page |
-| `script.js` | Frontend interactions |
-| `core.js` | Shared page functionality |
-| `style.css` | Main styles |
-| `pages.css` | Additional page styles |
-
-### 🚀 Getting Started
+### Installation
 
 Clone the repository:
 
@@ -67,87 +53,290 @@ git clone https://github.com/AmirXplus/Site.git
 cd Site
 ```
 
-Open `index.html` in your browser or use a local web server.
+### Running Locally
 
-### 🌐 Live Website
+You can open `index.html` directly in your browser.
 
-[Visit Sidka Shop](https://sidkashop.qzz.io)
+Alternatively, run a local server.
 
-### 👨‍💻 Developer
+**Windows PowerShell / CMD**
 
-**Amir — AmirXplus**
+```powershell
+py -m http.server 8000
+```
 
-- GitHub: [@AmirXplus](https://github.com/AmirXplus)
-- Telegram: [@IAmiro](https://t.me/IAmiro)
+**Linux / macOS**
+
+```bash
+python3 -m http.server 8000
+```
+
+**Android Termux**
+
+```bash
+pkg update
+pkg install git python
+git clone https://github.com/AmirXplus/Site.git
+cd Site
+python -m http.server 8000
+```
+
+Open:
+
+```text
+http://localhost:8000
+```
+
+### Editing
+
+You can edit the source files using:
+
+- Visual Studio Code
+- Notepad++
+- Sublime Text
+- Android code editors
+- GitHub Web Editor
+
+To edit directly on GitHub:
+
+1. Open the repository.
+2. Select a file.
+3. Click the edit icon.
+4. Make your changes.
+5. Commit the changes.
+
+### Deployment and Hosting
+
+This is a static frontend project. It can be deployed using:
+
+- GitHub Pages
+- Netlify
+- Cloudflare Pages
+- Vercel
+- Other static hosting providers
+
+#### GitHub Pages Setup
+
+1. Open the repository on GitHub.
+2. Navigate to **Settings**.
+3. Open **Pages**.
+4. Select **Deploy from a branch**.
+5. Choose the `main` branch.
+6. Select `/ (root)`.
+7. Save your settings.
+
+GitHub Pages will publish your website and provide a public URL.
+
+#### Custom Domain and DNS
+
+If you own a domain purchased from a provider such as DNSHE, you can connect it to your hosting provider.
+
+General steps:
+
+1. Open your domain provider's DNS management panel.
+2. Add the DNS records required by your hosting provider.
+3. Configure your custom domain in the hosting settings.
+4. Wait for DNS propagation.
+5. Enable HTTPS after domain verification.
+
+For GitHub Pages, the usual configuration includes:
+
+- A records for the root domain.
+- A CNAME record for a subdomain such as `www`, pointing to your GitHub Pages hostname.
+
+Always use the latest DNS values from GitHub's official documentation:
+
+https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site
+
+#### Updating the Website
+
+After making changes locally:
+
+```bash
+git add .
+git commit -m "Update website"
+git push origin main
+```
+
+If your hosting provider is connected to GitHub, updates may be deployed automatically.
+
+### Project Status
+
+This repository contains the source code of Sidka Shop. Its design and features may evolve over time.
+
+### License
+
+Unless a license file is included in this repository, all rights are reserved by the repository owner.
 
 ---
 
-<a id="فارسی"></a>
+<a id="persian"></a>
 
 ## 🇮🇷 فارسی
 
-### 📌 درباره پروژه
+[English](#english)
 
-**سیدکا شاپ** یک فروشگاه اینترنتی فارسی برای معرفی و ارائه خدمات دیجیتال و اشتراک‌های آنلاین است.
+### درباره پروژه
 
-این پروژه با تمرکز بر طراحی رابط کاربری، تجربه کاربری ساده، نمایش خدمات و ایجاد مسیر ارتباطی مناسب با مشتریان توسعه داده شده است.
+سیدکا شاپ یک فروشگاه اینترنتی فارسی با هدف معرفی و ارائه محصولات دیجیتال و خدمات آنلاین است.
 
-### ✨ امکانات
+این پروژه با تمرکز بر طراحی مدرن، تجربه کاربری مناسب، نمایش منظم محصولات و دسترسی آسان به بخش‌های مختلف سایت توسعه داده شده است.
 
-- 🛒 نمایش خدمات و محصولات دیجیتال
-- 💳 رابط کاربری پرداخت و ثبت سفارش
-- 📦 نمایش پلن‌ها و تعرفه اشتراک‌ها
-- 🎨 طراحی اختصاصی با تم تیره
-- 📱 سازگاری با موبایل و دسکتاپ
-- 🎟️ رابط پشتیبانی و ثبت تیکت
-- 🔎 اطلاعات سئو و اشتراک‌گذاری شبکه‌های اجتماعی
-- ⚡ تعاملات پویا با JavaScript
+### امکانات
 
-### 🛠️ تکنولوژی‌های استفاده‌شده
+- رابط کاربری مدرن
+- طراحی واکنش‌گرا برای موبایل و دسکتاپ
+- بخش معرفی محصولات و خدمات
+- نمایش قیمت‌ها و پلن‌های اشتراک
+- بخش درباره ما و تماس با ما
+- رابط کاربری فارسی
+- طراحی بصری اختصاصی
+- ساختار فرانت‌اند استاتیک
 
-- HTML5 برای ساختار صفحات
-- CSS3 برای طراحی و استایل‌دهی
-- JavaScript برای تعاملات و عملکرد صفحات
-- Cloudflare برای زیرساخت و سرویس‌های مرتبط
+### فناوری‌ها
 
-### 📂 فایل‌های اصلی
+- HTML5
+- CSS3
+- JavaScript
 
-| فایل | کاربرد |
-|---|---|
-| `index.html` | صفحه اصلی فروشگاه |
-| `script.js` | تعاملات رابط کاربری |
-| `core.js` | عملکردهای مشترک صفحات |
-| `style.css` | استایل اصلی |
-| `pages.css` | استایل صفحات داخلی |
+### مخزن پروژه
 
-### 🚀 نصب و اجرا
+https://github.com/AmirXplus/Site
 
-ابتدا مخزن را دریافت کنید:
+### نصب و دریافت پروژه
 
 ```bash
 git clone https://github.com/AmirXplus/Site.git
 cd Site
 ```
 
-سپس فایل `index.html` را در مرورگر باز کنید.
+### اجرای محلی
 
-### 🌐 مشاهده وب‌سایت
+می‌توانید فایل `index.html` را مستقیماً با مرورگر باز کنید.
 
-[ورود به سیدکا شاپ](https://sidkashop.qzz.io)
+همچنین می‌توانید از سرور محلی استفاده کنید.
 
-### 👨‍💻 توسعه‌دهنده
+**ویندوز PowerShell / CMD**
 
-**امیر — AmirXplus**
+```powershell
+py -m http.server 8000
+```
 
-- گیت‌هاب: [@AmirXplus](https://github.com/AmirXplus)
-- تلگرام: [@IAmiro](https://t.me/IAmiro)
+**لینوکس و macOS**
 
----
+```bash
+python3 -m http.server 8000
+```
 
-<div align="center">
+**اندروید Termux**
 
-**Made with ❤️ by Amir**
+```bash
+pkg update
+pkg install git python
+git clone https://github.com/AmirXplus/Site.git
+cd Site
+python -m http.server 8000
+```
 
-⭐ If you find this project interesting, consider giving it a star!
+سپس آدرس زیر را باز کنید:
 
-</div>
+```text
+http://localhost:8000
+```
+
+### ویرایش پروژه
+
+برای ویرایش فایل‌های پروژه می‌توانید از ابزارهای زیر استفاده کنید:
+
+- Visual Studio Code
+- Notepad++
+- Sublime Text
+- ویرایشگرهای کدنویسی اندروید
+- ویرایشگر آنلاین GitHub
+
+برای ویرایش مستقیم در GitHub:
+
+۱. وارد مخزن شوید.
+
+۲. فایل موردنظر را انتخاب کنید.
+
+۳. روی آیکون ویرایش کلیک کنید.
+
+۴. تغییرات را اعمال کنید.
+
+۵. تغییرات را Commit کنید.
+
+### انتشار و میزبانی
+
+این پروژه از نوع فرانت‌اند استاتیک است و می‌توان آن را روی سرویس‌های مختلف میزبانی منتشر کرد:
+
+- GitHub Pages
+- Netlify
+- Cloudflare Pages
+- Vercel
+- سایر سرویس‌های میزبانی استاتیک
+
+#### راه‌اندازی GitHub Pages
+
+۱. وارد مخزن پروژه شوید.
+
+۲. به بخش **Settings** بروید.
+
+۳. گزینه **Pages** را باز کنید.
+
+۴. گزینه **Deploy from a branch** را انتخاب کنید.
+
+۵. شاخه `main` را انتخاب کنید.
+
+۶. پوشه `/ (root)` را انتخاب کنید.
+
+۷. تنظیمات را ذخیره کنید.
+
+پس از انتشار، GitHub یک آدرس عمومی برای سایت ایجاد می‌کند.
+
+#### اتصال دامنه اختصاصی و DNS
+
+اگر دامنه‌ای از شرکت‌هایی مانند DNSHE خریداری کرده‌اید، می‌توانید آن را به سرویس میزبانی متصل کنید.
+
+مراحل کلی:
+
+۱. وارد پنل مدیریت دامنه شوید.
+
+۲. بخش مدیریت DNS را باز کنید.
+
+۳. رکوردهای موردنیاز سرویس میزبانی را وارد کنید.
+
+۴. دامنه را در تنظیمات سرویس میزبانی ثبت کنید.
+
+۵. منتظر انتشار تغییرات DNS بمانید.
+
+۶. پس از تأیید دامنه، HTTPS را فعال کنید.
+
+در GitHub Pages معمولاً:
+
+- برای دامنه اصلی از رکوردهای A استفاده می‌شود.
+- برای زیردامنه‌ای مانند `www` از رکورد CNAME استفاده می‌شود که به آدرس GitHub Pages اشاره می‌کند.
+
+مقادیر دقیق و به‌روز را از مستندات رسمی GitHub دریافت کنید:
+
+https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site
+
+#### به‌روزرسانی سایت
+
+پس از اعمال تغییرات:
+
+```bash
+git add .
+git commit -m "Update website"
+git push origin main
+```
+
+در صورت اتصال مخزن به سرویس میزبانی، تغییرات می‌توانند به‌صورت خودکار منتشر شوند.
+
+### وضعیت پروژه
+
+این مخزن شامل کدهای منبع وب‌سایت Sidka Shop است و امکانات و طراحی آن ممکن است در آینده تغییر کند.
+
+### مجوز
+
+در صورت نبود فایل License در مخزن، حقوق پروژه متعلق به مالک مخزن است.
